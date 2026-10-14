@@ -1,1 +1,1 @@
-# NexaCore Technologies - Training Project
+#Full-stack training project.
